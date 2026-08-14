@@ -15,8 +15,6 @@ git init, git status, git add, git diff, git commit, git log, git remote, git pu
 
 ## What I learned
 
-## What I learned
-
 Working with Git helped me understand how the staging area acts as a checkpoint
 
 between the working directory and the local repository, letting me review
